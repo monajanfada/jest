@@ -1,0 +1,26 @@
+### Environment ###
+.env
+src/.env
+.DS_Store
+src/.DS_Store
+
+### Node ###
+/node_modules
+
+### Temporary ###
+/tmp
+
+### vscode ###
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+*.code-workspace
+
+### IDEA ###
+/.idea
+*.iml
+
+### coverage ###
+/coverage

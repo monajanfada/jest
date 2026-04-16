@@ -1,0 +1,24 @@
+{
+  "compilerOptions": {
+    "lib": ["es2019", "dom"],
+    "module": "commonjs",
+    "target": "es2019",
+    "outDir": "./dist",
+    "rootDir": "./src",
+    "strict": true,
+    "esModuleInterop": true,
+    "resolveJsonModule": true,
+    "allowSyntheticDefaultImports": true,
+    "baseUrl": "./",
+    "paths": {
+      "@/api": ["src/api"],
+      "@/models": ["src/models"],
+      "@/services": ["src/services"],
+      "@/utils": ["src/utils"],
+      "@/tests": ["src/tests"],
+      "@/addressVerification": ["src/addressVerification"]
+    }
+  },
+  "include": ["src/**/*.ts"],
+  "exclude": ["node_modules"]
+}
